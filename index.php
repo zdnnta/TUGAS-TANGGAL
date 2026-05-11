@@ -1,9 +1,7 @@
 <?php
 
-// Mengambil angka hari saat ini (1 = Senin, 7 = Minggu)
 $hari = date("N");
 
-// Struktur kendali SWITCH
 switch ($hari) {
     case 1:
         $namaHari = "Senin";
@@ -30,7 +28,6 @@ switch ($hari) {
         $namaHari = "Hari tidak diketahui";
 }
 
-// Array nama bulan Indonesia
 $bulan = [
     1 => "Januari",
     2 => "Februari",
@@ -46,12 +43,10 @@ $bulan = [
     12 => "Desember"
 ];
 
-// Mengambil tanggal, bulan, dan tahun
 $tanggal = date("d");
 $namaBulan = $bulan[date("n")];
 $tahun = date("Y");
 
-// Output
 echo "Hari ini $namaHari, $tanggal $namaBulan $tahun";
 
 ?>
